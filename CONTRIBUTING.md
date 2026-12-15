@@ -19,7 +19,7 @@ For substantial behavior or UI changes, open an issue or discussion before inves
 
 Fork the repository, create a focused branch, and open a pull request against `main`. Contributors do not need write access.
 
-The repository owner is the only account permitted to merge into `main`. Branch protection requires pull requests from other accounts and blocks force-pushes and branch deletion. The owner retains a bypass for deliberate release or recovery work.
+Only the repository owner’s account may update `main`. Contributor and mixed work requires a pull request and human owner approval. The [owner delivery route](AGENTS.md#contribution-model) applies only to the owner’s own work. Never force-push or delete `main`.
 
 Keep each pull request reviewable. Do not combine a feature or fix with unrelated cleanup, dependency changes, renames, or formatting churn.
 
