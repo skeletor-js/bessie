@@ -44,7 +44,7 @@ No private workspace, personal machine path, or off-repository document is requi
 ## Contribution model
 
 - External contributors should fork the repository, create a focused branch, and open a pull request. Write access is not required.
-- Only the repository owner’s account may update `main`. For the owner’s own work, the owner or an agent explicitly directed by the owner may push directly to verified `main` after validation and delivery authorization. Open an owner PR or draft only on explicit request. Keep existing PRs on their review path. Contributor or mixed work requires a PR and human owner approval.
+- Only the repository owner’s account may update `main`. For the owner’s own work, the owner or an agent explicitly directed by the owner may push directly to verified `main` after validation. The owner’s request is the delivery authorization. Open an owner PR or draft only on explicit request. Keep existing PRs on their review path. Contributor or mixed work requires a PR and human owner approval.
 - Open an issue or discussion before investing in substantial product, architecture, or dependency changes.
 - Keep pull requests narrowly scoped. Do not mix behavior changes with unrelated cleanup, refactors, renames, or formatting churn.
 - Treat the compatibility baseline above as a contract. Changes to platform support, Herdr, libghostty, Sparkle, or public protocols require coordinated source, tests, documentation, and release review.
@@ -71,7 +71,7 @@ Do not delete, skip, weaken, narrow, or relabel a check to manufacture a pass. C
 
 ## Maintainer-only operations
 
-Publishing releases, changing repository visibility, deploying the site, modifying update feeds, signing, and notarization are separately authorized maintainer operations. An ordinary pull request must not perform or imply those actions.
+Publishing releases, changing repository visibility, deploying the site, modifying update feeds, signing, and notarization are separately authorized maintainer operations. Jordan asking for a release is that authorization. An ordinary pull request must not perform or imply those actions.
 
 ## Agent surfaces
 
